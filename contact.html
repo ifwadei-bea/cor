@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+    <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+
+
+    .song-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px;
+    }
+
+    .song {
+      background: white;
+      width: 250px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .song:hover {
+      transform: translateY(-5px);
+    }
+
+    .song img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .song h3 {
+      margin: 10px 0 5px 0;
+    }
+
+    audio {
+      width: 80%;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <center>
+  <header>
+    <nav class="navbar">
+      <img src="Cortis Logo.jpg" alt="Logo" class="logo-image"/>
+      <div class="logo">My<span>CORTIS</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Songs</a></li>
+      </ul>
+      <div class="menu-toggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <h1><span>CORTIS'</span> Songs</h1>
+
+    <div class="song-container">
+    <div class="song">
+      <img src="ok.jpg" alt="Rise Up">
+      <h3>Go!</h3>
+      <audio controls>
+        <source src="go.mp3" type="audio/mp3">
+      </audio>
+    </div>
+
+    <div class="song">
+      <img src="ok.jpg" alt="Night Drive">
+      <h3>What You Want</h3>
+      <audio controls>
+        <source src="wyw.mp3" type="audio/mp3">
+      </audio>
+    </div>
+
+    <div class="song">
+      <img src="ok.jpg" alt="Seaside">
+      <h3>Lullaby</h3>
+      <audio controls>
+        <source src="lul.mp3" type="audio/mp3">
+      </audio>
+    </div>
+
+    <div class="song">
+      <img src="ok.jpg" alt="Runaway">
+      <h3>FaSHioN</h3>
+      <audio controls>
+        <source src="fas.mp3" type="audio/mp3">
+      </audio>
+    </div>
+
+    <div class="song">
+      <img src="ok.jpg" alt="Night Drive">
+      <h3>JoyRide</h3>
+      <audio controls>
+        <source src="joy.mp3" type="audio/mp3">
+      </audio>
+    </div>
+
+  </div>
+
+  <a href="mv.html" class="btn">Our Favorite MV/song</a>
+</body>
+</html>
+  <br>
+  <br>
+  <a href="about.html" class="btn">About Me</a>
+  <a href="index.html" class="btn">Back to Home</a>
+  <br>
+  <a href="don.html" class="btn">Donation</a>
+  <br>
+  <br>
+  <br>
+  
+</center>
+</body>
+</html>

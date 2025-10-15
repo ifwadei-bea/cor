@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate via GCash</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #00adb5, #000000);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      color: #00fefe;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1em;
+      color: #d9ffff;
+      margin-bottom: 20px;
+    }
+
+    .gcash-box {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      width: 300px;
+      transition: all 0.3s ease;
+    }
+
+    .gcash-box:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    img {
+      width: 200px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    .number {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 10px 20px;
+      border-radius: 30px;
+      display: inline-block;
+      font-weight: bold;
+      color: #00fefe;
+      letter-spacing: 1px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .number:hover {
+      background: #00adb5;
+      color: #000;
+      transform: scale(1.05);
+    }
+
+    .note {
+      font-size: 0.9em;
+      color: #cceeee;
+      margin-top: 10px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 10px 25px;
+      background: linear-gradient(135deg, #00adb5, #08c6d1);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #08c6d1, #00adb5);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Donate via GCash</h1>
+  <p>Support us by sending your donation through GCash</p>
+
+  <div class="gcash-box">
+    <img src="qr.jpg" alt="GCash QR Code">
+    <div class="number" onclick="copyNumber()">0916 972 3607</div>
+    <div class="note">Tap the number to copy 💗</div>
+  </div>
+
+  <a href="index.html" class="btn">Back to Home</a>
+
+  <script>
+    function copyNumber() {
+      const number = "0916 972 3607"; // replace with your real GCash number
+      navigator.clipboard.writeText(number);
+      alert("GCash number copied ✅");
+    }
+  </script>
+</body>
+</html>
